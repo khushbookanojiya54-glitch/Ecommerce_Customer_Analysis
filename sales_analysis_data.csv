@@ -1,0 +1,31 @@
+Order_ID,Customer_Name,City,Category,Product,Unit_Price,Quantity,Order_Date,Revenue
+1001,Aarav,Mumbai,Electronics,Wireless Mouse,799,1,2026-01-05,799
+1002,Diya,Pune,Fashion,T-Shirt,499,2,2026-01-06,998
+1003,Kabir,Mumbai,Home,Water Bottle,299,3,2026-01-08,897
+1004,Anaya,Delhi,Electronics,Headphones,1499,1,2026-01-10,1499
+1005,Ishaan,Bengaluru,Beauty,Face Wash,249,2,2026-01-12,498
+1006,Meera,Pune,Fashion,Jeans,1199,1,2026-01-15,1199
+1007,Rohan,Mumbai,Electronics,Keyboard,999,1,2026-01-18,999
+1008,Sara,Hyderabad,Home,Bedsheet,899,1,2026-01-20,899
+1009,Vivaan,Delhi,Beauty,Moisturizer,399,3,2026-01-22,1197
+1010,Ira,Mumbai,Fashion,Kurti,799,2,2026-01-25,1598
+1011,Arjun,Pune,Electronics,Smart Watch,2499,1,2026-02-02,2499
+1012,Myra,Bengaluru,Home,Lamp,699,2,2026-02-04,1398
+1013,Aditya,Mumbai,Beauty,Sunscreen,549,1,2026-02-06,549
+1014,Kiara,Delhi,Fashion,Sneakers,1899,1,2026-02-08,1899
+1015,Reyansh,Hyderabad,Electronics,Power Bank,999,2,2026-02-11,1998
+1016,Aanya,Pune,Home,Storage Box,349,3,2026-02-13,1047
+1017,Atharv,Mumbai,Fashion,Hoodie,1299,1,2026-02-16,1299
+1018,Saanvi,Bengaluru,Beauty,Lip Balm,199,4,2026-02-18,796
+1019,Krish,Delhi,Electronics,Bluetooth Speaker,1799,1,2026-02-21,1799
+1020,Pari,Mumbai,Home,Cushion,399,2,2026-02-24,798
+1021,Dhruv,Pune,Electronics,USB Cable,199,3,2026-03-01,597
+1022,Navya,Hyderabad,Fashion,Dress,1599,1,2026-03-03,1599
+1023,Ayaan,Mumbai,Beauty,Shampoo,349,2,2026-03-05,698
+1024,Tara,Delhi,Home,Curtains,1099,1,2026-03-08,1099
+1025,Vihaan,Bengaluru,Electronics,Tablet Stand,599,2,2026-03-10,1198
+1026,Riya,Pune,Fashion,Top,699,2,2026-03-13,1398
+1027,Dev,Mumbai,Electronics,Earbuds,1999,1,2026-03-16,1999
+1028,Misha,Hyderabad,Beauty,Body Lotion,449,2,2026-03-19,898
+1029,Om,Delhi,Home,Desk Organizer,499,1,2026-03-22,499
+1030,Zoya,Mumbai,Fashion,Handbag,1499,1,2026-03-25,1499
